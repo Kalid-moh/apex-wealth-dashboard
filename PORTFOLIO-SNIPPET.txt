@@ -1,9 +1,0 @@
-After creating a public, privacy-safe GitHub repository, add this object to the projects array in your existing data.js file. Change the repo URL if you choose a different name.
-
-{
-  title: "Apex Wealth Advisors — Performance Dashboard",
-  category: "BUSINESS INTELLIGENCE",
-  description: "An interactive Power BI dashboard analyzing transaction activity, investment amounts, fee rates, advisor performance, asset classes, and year-to-date trends.",
-  tags: ["Power BI", "Data Modeling", "DAX", "Financial Analytics", "Data Visualization"],
-  repo: "https://github.com/Kalid-moh/apex-wealth-dashboard"
-},
