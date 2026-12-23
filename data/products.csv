@@ -1,0 +1,13 @@
+prd_id,prd_nm,asset_cls,risk_lvl,fee_pct
+PRD-01,Apex Blue Chip Equity Fund,equity,high,1.5
+PRD-02,Apex Growth Equity Fund,EQUITY,high,1.75
+PRD-03,Steady Income Bond Fund,bond,low,0.75
+PRD-04,Government Bond Fund,BOND,low,0.5
+PRD-05,Balanced Mutual Fund,mutual fund,medium,1.2
+PRD-06,Diversified Mutual Fund,Mutual Fund,medium,1.1
+PRD-07,Tech Sector ETF,etf,high,0.6
+PRD-08,Broad Market ETF,ETF,medium,0.4
+PRD-09,Emerging Markets Equity Fund,equity,high,1.9
+PRD-10,Corporate Bond Fund,BOND,low,0.65
+PRD-11,Dividend Income Fund,mutual fund,medium,1.05
+PRD-12,Gold & Commodities ETF,ETF,medium,0.55
